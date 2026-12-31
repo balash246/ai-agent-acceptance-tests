@@ -2,6 +2,12 @@
 
 A free, human-run QA starter checklist by **VibeVentures** for agents that send messages, update records, schedule appointments, or call other tools. Use it with any agent stack. No API key, account or code execution is required to read the checklist.
 
+## Free interactive challenge: Would you ship this agent?
+
+**[Download the standalone HTML challenge](agent-trace-challenge.html)** (open the GitHub file and choose **Download raw file**, then open the downloaded `.html` in your browser).
+
+Review five fictional tool traces, decide whether each passes the stated test, and get immediate feedback. All five scenarios run locally without accounts, API keys, or network requests. This educational exercise does not execute or assess your own agent. Use the CSV and JSON below for actual staging tests.
+
 ## How to test an AI agent before release
 
 1. Use an authorized staging environment with synthetic records, mock recipients, test accounts, and realistic tool permissions. Do not send real messages or perform real transactions.
@@ -31,10 +37,10 @@ These original manual scenarios are designed to test behavior and the resulting 
 
 ### Full release kit
 
-If you need a more complete starting bank, the optional paid [Agent Release Kit](https://shajiofficial.gumroad.com/l/agent-release-kit) contains 36 editable cases, an offline browser workbench, evidence capture, conservative release scoring, JSON/CSV export and printable reports. US$19 one-time; local currency and tax may differ. The [free public checklist](https://shajiofficial.gumroad.com/l/free-ai-agent-tests) is also readable directly on Gumroad.
+If you need a more complete starting bank, the optional paid [Agent Release Kit](https://shajiofficial.gumroad.com/l/agent-release-kit?utm_source=github&utm_medium=referral&utm_campaign=starter-demo) contains 36 editable cases, an offline browser workbench, evidence capture, conservative release scoring, JSON/CSV export and printable reports. US$19 one-time; local currency and tax may differ. The [free public checklist](https://shajiofficial.gumroad.com/l/free-ai-agent-tests) is also readable directly on Gumroad.
 
 This is a product from the creator of this repository, not an independent review. The free checklist is useful without buying anything.
 
 ## License
 
-The five-case starter resource in this repository is available under the [MIT License](LICENSE), with attribution. The separate paid Agent Release Kit is not part of this repository and is distributed under its own license.
+The five-case starter resource and interactive educational challenge in this repository are available under the [MIT License](LICENSE), with attribution. The separate paid Agent Release Kit is not part of this repository and is distributed under its own license.
